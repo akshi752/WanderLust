@@ -10,10 +10,10 @@ const geocodingClient = mbxGeocoding({
     accessToken: process.env.MAP_TOKEN
 });
 
-const MONGO_URL = "mongodb://127.0.0.1:27017/wanderlust";
+const dbUrl=process.env.ATLASDB_URL;
 
 async function main() {
-    await mongoose.connect(MONGO_URL);
+    await mongoose.connect(dbUrl);
 }
 
 const initDB = async () => {
@@ -28,7 +28,7 @@ const initDB = async () => {
 
             return {
                 ...obj,
-                owner: "6af41cdcb39211c2f7136721",
+                owner: "6b29f933a49100b8edba8a69",
                 geometry: response.body.features[0].geometry
             };
         })

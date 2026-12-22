@@ -91,9 +91,12 @@
           <p class="starability-result" data-rating="<%=review.rating%>"></p>
           <div class="card-text"><%=review.comment%></div>
         </div>
+        <%if(currUser && review.author.equals(currUser._id)){%>
         <form method="POST" action="/listings/<%=listing._id%>/reviews/<%=review._id%>?_method=DELETE" class="mb-3 mt-1">
         <button class="btn btn-sm btn-dark">delete</button>
+        
       </form>
+      <%}%>
       </div>
     
       <%}%>
