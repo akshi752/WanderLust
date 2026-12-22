@@ -2,7 +2,7 @@
 
 A full-stack vacation rental web app inspired by Airbnb. Browse stays, view them on an interactive map, list your own property and leave reviews.
 
-### 🔗 [View the live demo](https://wanderlust-slrx.onrender.com)
+### 🔗 [View the live demo](https://wanderlust-slrx.onrender.com/listings)
 
 > The first load may take a little while if the server has been idle.
 
